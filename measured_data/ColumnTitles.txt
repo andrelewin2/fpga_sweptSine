@@ -1,0 +1,2 @@
+The columns are titled as such
+Frequency, Amplification, Phase Shift
